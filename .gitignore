@@ -1,0 +1,6 @@
+build/
+*.o
+*.a
+*.out
+data/
+.DS_Store
